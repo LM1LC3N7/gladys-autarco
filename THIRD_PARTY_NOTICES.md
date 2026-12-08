@@ -62,4 +62,4 @@ from the sibling integrations
 [gladys-zeversolar](https://github.com/LM1LC3N7/gladys-zeversolar) (the cover
 image script). Same project, Apache-2.0.
 
-Autarco and its logo are trademarks of Autarco Group B.V. This integration is unofficial and is not affiliated with, endorsed or sponsored by Autarco Group B.V.
+Autarco and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by their respective owner.

@@ -145,4 +145,4 @@ the password is ever written to the logs, to the status or to `/data` (the
 account is kept there as a salted fingerprint only). The names of the
 installations are kept in memory only.
 
-Autarco and its logo are trademarks of Autarco Group B.V. This integration is unofficial and is not affiliated with, endorsed or sponsored by Autarco Group B.V.
+Autarco and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by their respective owner.

@@ -158,4 +158,4 @@ le mot de passe ne sont jamais écrits dans les journaux, dans l'état ou dans
 `/data` (le compte n'y est gardé que sous forme d'empreinte salée). Les noms
 des installations ne sont gardés qu'en mémoire.
 
-Autarco et son logo sont des marques de Autarco Group B.V. Cette intégration est non officielle, sans lien avec Autarco Group B.V. ni approuvée par Autarco Group B.V.
+Autarco et son logo sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec leur titulaire ni approuvée par lui.
